@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devpilot-toolkit"
+version = "0.1.0"
+description = "An open-source developer productivity toolkit."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "DevPilot Contributors" }
+]
+keywords = ["developer-tools", "productivity", "cli", "python", "json"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent"
+]
+
+[project.scripts]
+devpilot = "devpilot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
